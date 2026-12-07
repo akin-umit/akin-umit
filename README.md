@@ -2,6 +2,8 @@
 
 ![Ümit Akın — Product Engineering and Open Source](assets/umit-akin-hero.png)
 
+<sub>SaaS ürünleri · self-hosted altyapı · Windows entegrasyonu · açık kaynak · güvenilir dağıtım</sub>
+
 ### Ürün geliştirme · self-hosted altyapı · açık kaynak katkıları
 
 [![Profile views](https://komarev.com/ghpvc/?username=akin-umit&label=Profil%20görüntülenme&color=14b8a6&style=flat)](https://github.com/akin-umit)
@@ -32,6 +34,8 @@ I build practical software around **product engineering, self-hosted infrastruct
 İşletme operasyonlarını web uygulaması, yerel Windows bağlantısı ve self-hosted veri altyapısıyla bir araya getiren çok kiracılı ürün ekosistemi.
 
 ![Aqenta ürün ekosistemi — web paneli, POS, yerel ajan ve self-hosted altyapı](assets/aqenta-ecosystem.png)
+
+<div align="center"><sub>İşletme ve POS → Web yönetimi → Yerel Connect ajanı → Güvenli self-hosted veri katmanı</sub></div>
 
 - 🌐 [Aqenta uygulaması](https://app.aqenta.com.tr)
 - 📦 [Aqenta Connect sürümleri](https://github.com/akin-umit/aqenta-connect-releases)
