@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="400" viewBox="0 0 1400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Ümit Akın — Product Engineer and Infrastructure Builder</title>
+  <desc id="desc">Professional profile header for Ümit Akın, building SaaS products, self-hosted systems and Windows integrations since 2015.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="0.58" stop-color="#0c1729"/><stop offset="1" stop-color="#17132d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2dd4bf" stop-opacity=".18"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1400" height="400" rx="26" fill="url(#bg)"/>
+  <circle cx="1190" cy="75" r="250" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M0 365C310 300 490 410 760 340S1130 300 1400 345V400H0Z" fill="#0b2032" opacity=".55"/>
+  <rect x="70" y="68" width="7" height="252" rx="3.5" fill="url(#accent)"/>
+  <text x="112" y="137" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="750" letter-spacing=".4">Ümit Akın</text>
+  <text x="114" y="187" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="550" letter-spacing="1.8">PRODUCT ENGINEER · INFRASTRUCTURE BUILDER</text>
+  <text x="114" y="239" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="20">SaaS products, self-hosted platforms and Windows integrations.</text>
+  <g transform="translate(114 276)" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="650">
+    <rect width="150" height="42" rx="21" fill="#10243a" stroke="#2dd4bf"/><text x="75" y="27" text-anchor="middle" fill="#d5fbf6">Since 2015</text>
+    <rect x="164" width="185" height="42" rx="21" fill="#141f39" stroke="#568fdc"/><text x="256.5" y="27" text-anchor="middle" fill="#e0ecff">AkinHost · Aqenta</text>
+    <rect x="363" width="150" height="42" rx="21" fill="#1b1936" stroke="#8b5cf6"/><text x="438" y="27" text-anchor="middle" fill="#eee7ff">Open Source</text>
+  </g>
+
+  <g transform="translate(865 73)" font-family="Segoe UI, Arial, sans-serif">
+    <path d="M96 70L245 38L365 120L300 245L145 260L48 172Z" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55"/>
+    <path d="M96 70L300 245M245 38L145 260M48 172L365 120" stroke="#33445f" opacity=".8"/>
+    <g transform="translate(46 32)"><rect width="145" height="76" rx="16" fill="#0e2034" stroke="#2dd4bf"/><circle cx="27" cy="25" r="8" fill="#2dd4bf"/><text x="24" y="56" fill="#e2e8f0" font-size="15" font-weight="650">PRODUCT</text></g>
+    <g transform="translate(202 0)"><rect width="145" height="76" rx="16" fill="#111e35" stroke="#43b2d1"/><circle cx="27" cy="25" r="8" fill="#43b2d1"/><text x="24" y="56" fill="#e2e8f0" font-size="15" font-weight="650">DATA</text></g>
+    <g transform="translate(322 82)"><rect width="145" height="76" rx="16" fill="#151b36" stroke="#6684d8"/><circle cx="27" cy="25" r="8" fill="#6684d8"/><text x="24" y="56" fill="#e2e8f0" font-size="15" font-weight="650">DESKTOP</text></g>
+    <g transform="translate(257 207)"><rect width="145" height="76" rx="16" fill="#191835" stroke="#8067d2"/><circle cx="27" cy="25" r="8" fill="#8067d2"/><text x="24" y="56" fill="#e2e8f0" font-size="15" font-weight="650">DELIVERY</text></g>
+    <g transform="translate(102 222)"><rect width="145" height="76" rx="16" fill="#171a36" stroke="#6f78d5"/><circle cx="27" cy="25" r="8" fill="#6f78d5"/><text x="24" y="56" fill="#e2e8f0" font-size="15" font-weight="650">OPEN SOURCE</text></g>
+    <g transform="translate(0 134)"><rect width="145" height="76" rx="16" fill="#102039" stroke="#38c2c3"/><circle cx="27" cy="25" r="8" fill="#38c2c3"/><text x="24" y="56" fill="#e2e8f0" font-size="15" font-weight="650">INFRA</text></g>
+  </g>
+</svg>

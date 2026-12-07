@@ -1,12 +1,8 @@
 <div align="center">
 
-![Ümit Akın — Product Engineering and Open Source](assets/umit-akin-hero.png)
+![Ümit Akın — Product Engineer and Infrastructure Builder](assets/profile-header.svg)
 
-<sub>SaaS ürünleri · self-hosted altyapı · Windows entegrasyonu · açık kaynak · güvenilir dağıtım</sub>
-
-### Ürün geliştirme · self-hosted altyapı · Windows entegrasyonu · açık kaynak
-
-[Ürünler](#ürünler-ve-projeler) · [Açık kaynak](#açık-kaynak-katkıları) · [Teknolojiler](#teknoloji-alanım) · [İletişim](#iletişim)
+[Hikâyem](#ben-kimim) · [Ürünler](#seçili-ürünler) · [Açık kaynak](#açık-kaynak-katkıları) · [Teknoloji](#teknoloji-alanım) · [İletişim](#iletişim)
 
 </div>
 
@@ -22,43 +18,56 @@ I build practical software around **product engineering, self-hosted infrastruct
 
 [AkinHost yolculuğunun tamamını oku →](https://akinhost.com/hakkimizda)
 
-## Ne inşa ediyorum?
+## Seçili ürünler
 
-- **Ürün mühendisliği:** çok kiracılı SaaS, operasyon panelleri ve gerçek iş akışları
-- **Veri ve altyapı:** Supabase, PostgreSQL, self-hosting, Docker ve dağıtım otomasyonu
-- **Entegrasyon:** web uygulamaları ile Windows masaüstü servisleri arasında güvenilir iletişim
-- **Otomasyon:** kurulum, güncelleme, yedekleme, geri alma ve doğrulama araçları
-- **Açık kaynak:** Türkçe dokümantasyon, yerelleştirme ve topluluk katkıları
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Aqenta</h3>
+<p>Restoran ve hizmet işletmeleri için operasyon, sipariş, QR menü, mutfak akışı ve müşteri iletişimini tek çok kiracılı platformda birleştiren ürün ekosistemi. Yerel yazıcı ve cihaz işlemleri Windows Connect ajanıyla web platformuna bağlanır.</p>
+<p><strong>Odak:</strong> SaaS · AI destekli iletişim · yerel entegrasyon · güvenli dağıtım</p>
+<p><a href="https://app.aqenta.com.tr">Ürünü aç ↗</a> · <a href="https://github.com/akin-umit/aqenta-connect-releases">Connect sürümleri ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>AkinHost</h3>
+<p>2015'te oyun sunucularıyla başlayan; bugün hosting, alan adı, kurumsal yazılım ve süreç otomasyonu sunan teknoloji altyapısı.</p>
+<p><strong>Odak:</strong> hosting · otomasyon · kurumsal yazılım · AI sistemleri</p>
+<p><a href="https://akinhost.com">AkinHost ↗</a> · <a href="https://akinhost.com/hakkimizda">Hikâye ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>AkinHost Restaurant</h3>
+<p>Masa ve sipariş yönetimi, POS, mutfak/yazıcı akışları ve çevrim içi platform operasyonlarını aynı çalışma yüzeyinde toplar. Profit Guard doğrulanmış maliyet ve kesintilerle fiyat kararını destekler; güncellemeler yedek ve geri dönüş zinciriyle uygulanır.</p>
+<p><strong>Odak:</strong> POS · Profit Guard · Connect Bridge · güvenli güncelleme</p>
+</td>
+<td width="50%" valign="top">
+<h3>Aqenta AI Gateway</h3>
+<p>Farklı AI sağlayıcılarını tek Aqenta API yüzeyinde birleştiren, sağlayıcı anahtarlarını ve yönlendirme ayrıntılarını istemciden ayıran geçit platformu. Chat, kullanım yönetimi, model erişimi ve geliştirici CLI deneyimini ortak ürün katmanında toplar.</p>
+<p><strong>Odak:</strong> provider bağımsız gateway · API uyumluluğu · erişim planları · CLI</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Kepenk</h3>
+<p>Bağımsız mağazalar için vitrin, mağaza paneli ve platform yönetimini aynı çok kiracılı ticaret temelinde birleştiren yeni nesil ürün altyapısı. Kiracı yalıtımı ve yetki sınırları PostgreSQL/RLS katmanında tasarlanır.</p>
+<p><strong>Odak:</strong> commerce · storefront · tenant isolation · güvenli platform çekirdeği</p>
+</td>
+<td width="50%" valign="top">
+<h3>Supabase Türkiye</h3>
+<p>Supabase ekosistemi için Türkçe dokümantasyon, self-host iyileştirmeleri, kurulum araçları ve açık kaynak topluluk çalışmaları.</p>
+<p><a href="https://github.com/akin-umit/supabase-turkiye-community">Kaynak depoya git ↗</a></p>
+</td>
+</tr>
+</table>
 
-## Ürünler ve projeler
+<sub>Özel ürünler problem alanlarını gösterecek düzeyde özetlenir; özel kod, müşteri verisi ve operasyon ayrıntıları paylaşılmaz.</sub>
 
-### Aqenta
-
-İşletme operasyonlarını web uygulaması, yerel Windows bağlantısı ve self-hosted veri altyapısıyla bir araya getiren çok kiracılı ürün ekosistemi.
+## Aqenta sistem tasarımı
 
 ![Aqenta ürün ekosistemi — web paneli, POS, yerel ajan ve self-hosted altyapı](assets/aqenta-ecosystem.png)
 
 <div align="center"><sub>İşletme ve POS → Web yönetimi → Yerel Connect ajanı → Güvenli self-hosted veri katmanı</sub></div>
-
-- 🌐 [Aqenta uygulaması](https://app.aqenta.com.tr)
-- 📦 [Aqenta Connect sürümleri](https://github.com/akin-umit/aqenta-connect-releases)
-- 🔐 Ana ürün ve altyapı kaynakları özel depolarda korunur; herkese açık depoda yalnızca dağıtım için gerekli sürüm dosyaları bulunur.
-
-### Özel ürün çalışmaları
-
-| Ürün / sistem | Odak | Görünürlük |
-|---|---|---|
-| **Aqenta SaaS** | Çok kiracılı işletme yönetimi, yerel ajan bağlantısı ve self-hosted platform | Özel ana kaynak + herkese açık sürüm kanalı |
-| **AkinHost Restaurant** | Restoran POS, kârlılık kontrolü ve güncelleme güvenli lisans altyapısı | Özel ürün |
-| **Aqenta AI Gateway** | Ürünler için kontrollü AI istek ve entegrasyon katmanı | Özel altyapı |
-
-Bu projeler burada pazarlama iddiası olarak değil, üzerinde çalıştığım problem alanlarını göstermek için özetlenmiştir. Özel kod, müşteri verisi ve operasyon ayrıntıları paylaşılmaz.
-
-### Supabase Türkiye Community
-
-Supabase ekosistemi için Türkçe dokümantasyon, self-host iyileştirmeleri, kurulum araçları ve topluluk kaynakları.
-
-[Kaynak depoya git →](https://github.com/akin-umit/supabase-turkiye-community)
 
 ## Açık kaynak katkıları
 
@@ -72,7 +81,7 @@ Supabase ekosistemi için Türkçe dokümantasyon, self-host iyileştirmeleri, k
 
 ![TypeScript, JavaScript, React, Node.js, .NET, Supabase, PostgreSQL, Docker, PowerShell ve Windows](assets/tech-stack.svg)
 
-## Çalışma yaklaşımım
+## Teslim standardım
 
 ![Kaynaktan canlı doğrulamaya ve geri alma planına uzanan mühendislik akışı](assets/engineering-flow.svg)
 
