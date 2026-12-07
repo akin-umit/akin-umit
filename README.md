@@ -23,12 +23,14 @@ I build practical software around **product engineering, self-hosted infrastruct
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/product-aqenta.png" width="100%" alt="Aqenta çok kiracılı restoran ve işletme operasyon ekosistemi" />
 <h3>Aqenta</h3>
 <p>Restoran ve hizmet işletmeleri için operasyon, sipariş, QR menü, mutfak akışı ve müşteri iletişimini tek çok kiracılı platformda birleştiren ürün ekosistemi. Yerel yazıcı ve cihaz işlemleri Windows Connect ajanıyla web platformuna bağlanır.</p>
 <p><strong>Odak:</strong> SaaS · AI destekli iletişim · yerel entegrasyon · güvenli dağıtım</p>
 <p><a href="https://app.aqenta.com.tr">Ürünü aç ↗</a> · <a href="https://github.com/akin-umit/aqenta-connect-releases">Connect sürümleri ↗</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="assets/product-akinhost.png" width="100%" alt="AkinHost sunucu, hosting, yazılım, otomasyon ve yapay zekâ altyapısı" />
 <h3>AkinHost</h3>
 <p>2015'te oyun sunucularıyla başlayan; bugün hosting, alan adı, kurumsal yazılım ve süreç otomasyonu sunan teknoloji altyapısı.</p>
 <p><strong>Odak:</strong> hosting · otomasyon · kurumsal yazılım · AI sistemleri</p>
@@ -37,11 +39,13 @@ I build practical software around **product engineering, self-hosted infrastruct
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/product-restaurant.png" width="100%" alt="AkinHost Restaurant POS, mutfak, maliyet kontrolü ve güvenli güncelleme akışı" />
 <h3>AkinHost Restaurant</h3>
 <p>Masa ve sipariş yönetimi, POS, mutfak/yazıcı akışları ve çevrim içi platform operasyonlarını aynı çalışma yüzeyinde toplar. Profit Guard doğrulanmış maliyet ve kesintilerle fiyat kararını destekler; güncellemeler yedek ve geri dönüş zinciriyle uygulanır.</p>
 <p><strong>Odak:</strong> POS · Profit Guard · Connect Bridge · güvenli güncelleme</p>
 </td>
 <td width="50%" valign="top">
+<img src="assets/product-ai-gateway.png" width="100%" alt="Aqenta AI Gateway güvenli ve sağlayıcı bağımsız yapay zekâ yönlendirme katmanı" />
 <h3>Aqenta AI Gateway</h3>
 <p>Farklı AI sağlayıcılarını tek Aqenta API yüzeyinde birleştiren, sağlayıcı anahtarlarını ve yönlendirme ayrıntılarını istemciden ayıran geçit platformu. Chat, kullanım yönetimi, model erişimi ve geliştirici CLI deneyimini ortak ürün katmanında toplar.</p>
 <p><strong>Odak:</strong> provider bağımsız gateway · API uyumluluğu · erişim planları · CLI</p>
@@ -49,11 +53,13 @@ I build practical software around **product engineering, self-hosted infrastruct
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/product-kepenk.png" width="100%" alt="Kepenk çok kiracılı mağaza, vitrin ve ticaret platformu" />
 <h3>Kepenk</h3>
 <p>Bağımsız mağazalar için vitrin, mağaza paneli ve platform yönetimini aynı çok kiracılı ticaret temelinde birleştiren yeni nesil ürün altyapısı. Kiracı yalıtımı ve yetki sınırları PostgreSQL/RLS katmanında tasarlanır.</p>
 <p><strong>Odak:</strong> commerce · storefront · tenant isolation · güvenli platform çekirdeği</p>
 </td>
 <td width="50%" valign="top">
+<img src="assets/product-supabase-tr.png" width="100%" alt="Supabase Türkiye dokümantasyon, self-host ve açık kaynak topluluk altyapısı" />
 <h3>Supabase Türkiye</h3>
 <p>Supabase ekosistemi için Türkçe dokümantasyon, self-host iyileştirmeleri, kurulum araçları ve açık kaynak topluluk çalışmaları.</p>
 <p><a href="https://github.com/akin-umit/supabase-turkiye-community">Kaynak depoya git ↗</a></p>
@@ -61,7 +67,7 @@ I build practical software around **product engineering, self-hosted infrastruct
 </tr>
 </table>
 
-<sub>Özel ürünler problem alanlarını gösterecek düzeyde özetlenir; özel kod, müşteri verisi ve operasyon ayrıntıları paylaşılmaz.</sub>
+<sub>Özgün ürün konsept görselleri bu profil için üretildi. Özel ürünler problem alanlarını gösterecek düzeyde özetlenir; özel kod, müşteri verisi ve operasyon ayrıntıları paylaşılmaz.</sub>
 
 ## Aqenta sistem tasarımı
 
