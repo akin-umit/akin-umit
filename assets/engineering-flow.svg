@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="190" viewBox="0 0 1400 190" role="img" aria-labelledby="title desc">
+  <title id="title">Mühendislik teslim akışı</title>
+  <desc id="desc">Kaynaktan canlı doğrulama ve geri alma planına kadar güvenilir teslim akışı.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#141329"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <rect width="1400" height="190" rx="20" fill="url(#bg)"/>
+  <text x="52" y="42" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="1.4">RELIABLE DELIVERY FLOW</text>
+  <path d="M145 111H1255" stroke="url(#accent)" stroke-width="3" opacity="0.8"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(145 111)"><circle r="34" fill="#10233a" stroke="#2dd4bf" stroke-width="2"/><text y="6" fill="#f8fafc" font-size="17" font-weight="650">Kaynak</text></g>
+    <g transform="translate(330 111)"><circle r="34" fill="#10233a" stroke="#32c7c8" stroke-width="2"/><text y="6" fill="#f8fafc" font-size="17" font-weight="650">Test</text></g>
+    <g transform="translate(515 111)"><circle r="34" fill="#132039" stroke="#48aee0" stroke-width="2"/><text y="6" fill="#f8fafc" font-size="17" font-weight="650">Paket</text></g>
+    <g transform="translate(700 111)"><circle r="34" fill="#17203a" stroke="#638edc" stroke-width="2"/><text y="6" fill="#f8fafc" font-size="17" font-weight="650">Dağıtım</text></g>
+    <g transform="translate(885 111)"><circle r="40" fill="#191d39" stroke="#7873d4" stroke-width="2"/><text y="1" fill="#f8fafc" font-size="16" font-weight="650">Canlı</text><text y="20" fill="#f8fafc" font-size="16" font-weight="650">doğrulama</text></g>
+    <g transform="translate(1070 111)"><circle r="40" fill="#1d1936" stroke="#8663cf" stroke-width="2"/><text y="1" fill="#f8fafc" font-size="16" font-weight="650">Gözlem</text><text y="20" fill="#f8fafc" font-size="16" font-weight="650">ve kanıt</text></g>
+    <g transform="translate(1255 111)"><circle r="40" fill="#211733" stroke="#8b5cf6" stroke-width="2"/><text y="1" fill="#f8fafc" font-size="16" font-weight="650">Geri alma</text><text y="20" fill="#f8fafc" font-size="16" font-weight="650">planı</text></g>
+  </g>
+</svg>

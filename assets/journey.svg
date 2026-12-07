@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="260" viewBox="0 0 1400 260" role="img" aria-labelledby="title desc">
+  <title id="title">Ümit Akın teknoloji yolculuğu</title>
+  <desc id="desc">2015 oyun sunucularından bugünün ürün mühendisliği ve self-hosted platformlarına uzanan yolculuk.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#17142d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <rect width="1400" height="260" rx="22" fill="url(#bg)"/>
+  <text x="54" y="50" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="1.5">2015'TEN BUGÜNE</text>
+  <path d="M150 118H1250" stroke="url(#accent)" stroke-width="4"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(150 118)">
+      <circle r="18" fill="#2dd4bf"/><circle r="7" fill="#07111f"/>
+      <text x="0" y="-40" text-anchor="middle" fill="#f8fafc" font-size="26" font-weight="700">2015</text>
+      <text x="0" y="54" text-anchor="middle" fill="#e2e8f0" font-size="19" font-weight="600">Oyun sunucuları</text>
+      <text x="0" y="80" text-anchor="middle" fill="#94a3b8" font-size="15">performans · süreklilik · müdahale</text>
+    </g>
+    <g transform="translate(515 118)">
+      <circle r="18" fill="#47b6d5"/><circle r="7" fill="#07111f"/>
+      <text x="0" y="-40" text-anchor="middle" fill="#f8fafc" font-size="26" font-weight="700">2017</text>
+      <text x="0" y="54" text-anchor="middle" fill="#e2e8f0" font-size="19" font-weight="600">Yazılım &amp; otomasyon</text>
+      <text x="0" y="80" text-anchor="middle" fill="#94a3b8" font-size="15">işletme süreçleri · web altyapıları</text>
+    </g>
+    <g transform="translate(885 118)">
+      <circle r="18" fill="#6f82d8"/><circle r="7" fill="#07111f"/>
+      <text x="0" y="-40" text-anchor="middle" fill="#f8fafc" font-size="26" font-weight="700">2022</text>
+      <text x="0" y="54" text-anchor="middle" fill="#e2e8f0" font-size="19" font-weight="600">AI destekli sistemler</text>
+      <text x="0" y="80" text-anchor="middle" fill="#94a3b8" font-size="15">akıllı akışlar · karar desteği</text>
+    </g>
+    <g transform="translate(1250 118)">
+      <circle r="18" fill="#8b5cf6"/><circle r="7" fill="#07111f"/>
+      <text x="0" y="-40" text-anchor="middle" fill="#f8fafc" font-size="26" font-weight="700">BUGÜN</text>
+      <text x="0" y="54" text-anchor="middle" fill="#e2e8f0" font-size="19" font-weight="600">Ürün mühendisliği</text>
+      <text x="0" y="80" text-anchor="middle" fill="#94a3b8" font-size="15">SaaS · self-hosted · Windows</text>
+    </g>
+  </g>
+</svg>
