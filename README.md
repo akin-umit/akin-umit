@@ -28,13 +28,28 @@
 
 ![Ümit Akın — 2015'ten bugüne teknoloji yolculuğu](assets/journey.svg)
 
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>01 · Ürün mühendisliği</h3>
+<p>Gerçek işletme akışlarını çok kiracılı SaaS ürünlerine, yönetim panellerine ve sürdürülebilir servis katmanlarına dönüştürüyorum.</p>
+</td>
+<td width="34%" valign="top">
+<h3>02 · Altyapı ve entegrasyon</h3>
+<p>Self-hosted veri platformlarını, web uygulamalarını ve Windows masaüstü bileşenlerini güvenli bir çalışma zincirinde birleştiriyorum.</p>
+</td>
+<td width="33%" valign="top">
+<h3>03 · Güvenilir teslim</h3>
+<p>Test, paketleme, dağıtım, canlı doğrulama ve geri dönüş planını ürünün ayrılmaz bir parçası olarak ele alıyorum.</p>
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-### Practical products. Reliable infrastructure. Verifiable delivery.
+**Practical products · Reliable infrastructure · Verifiable delivery**
 
-<sub>Ürün mühendisliği · self-hosted altyapı · masaüstü entegrasyonu · otomasyon</sub>
-
-[AkinHost yolculuğunu keşfet ↗](https://akinhost.com/hakkimizda)
+[Seçili ürünleri incele ↓](#seçili-ürünler) · [AkinHost yolculuğunu keşfet ↗](https://akinhost.com/hakkimizda)
 
 </div>
 
