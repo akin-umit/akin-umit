@@ -2,21 +2,41 @@
 
 ![Ümit Akın — Product Engineer and Infrastructure Builder](assets/profile-header.svg)
 
-[Hikâyem](#ben-kimim) · [Ürünler](#seçili-ürünler) · [Açık kaynak](#açık-kaynak-katkıları) · [Teknoloji](#teknoloji-alanım) · [İletişim](#iletişim)
+[Hikâyem](#ben-kimim) · [Ürünler](#seçili-ürünler) · [Açık kaynak](#açık-kaynak-katkıları) · [Mühendislik](#mühendislik-yaklaşımı) · [İletişim](#iletişim)
 
 </div>
 
 ## Ben kimim?
 
-Ben **Ümit Akın**. Teknoloji yolculuğuma 2015'te AkinHost ile oyun sunucuları barındırarak başladım. Düşük gecikme, kesintisiz erişim ve anlık müdahale isteyen sistemlerde edindiğim operasyon refleksini 2017'den itibaren kurumsal yazılım ve iş süreçleri otomasyonuna taşıdım. 2022'nin sonundan bu yana odağımda yapay zekâ destekli sistemler, güvenilir ürün altyapıları ve akıllı iş akışları var.
-
-Bugün gerçek işletme ihtiyaçlarını; **çok kiracılı SaaS**, **self-hosted veri altyapısı**, **Windows masaüstü entegrasyonu** ve **güvenli dağıtım süreçleriyle** bir araya getiren ürünler geliştiriyorum.
+<table>
+<tr>
+<td width="64%" valign="top">
+<h3>Operasyondan ürün mühendisliğine</h3>
+<p>Ben <strong>Ümit Akın</strong>. Teknoloji yolculuğuma 2015'te AkinHost ile oyun sunucuları barındırarak başladım. Düşük gecikme, kesintisiz erişim ve anlık müdahale isteyen sistemlerde edindiğim operasyon refleksini 2017'den itibaren kurumsal yazılım ve iş süreçleri otomasyonuna taşıdım.</p>
+<p>2022'nin sonundan bu yana odağımda yapay zekâ destekli sistemler, güvenilir ürün altyapıları ve gerçek işletme ihtiyaçlarını çözen akıllı iş akışları var.</p>
+</td>
+<td width="36%" valign="top">
+<h3>Bugünkü odağım</h3>
+<p>◆ Çok kiracılı SaaS ürünleri</p>
+<p>◆ Self-hosted veri altyapısı</p>
+<p>◆ Windows masaüstü entegrasyonu</p>
+<p>◆ AI destekli iş akışları</p>
+<p>◆ Güvenli dağıtım ve geri dönüş</p>
+</td>
+</tr>
+</table>
 
 ![Ümit Akın — 2015'ten bugüne teknoloji yolculuğu](assets/journey.svg)
 
-I build practical software around **product engineering, self-hosted infrastructure and automation**. My focus is not only getting a feature to run, but making it testable, recoverable and maintainable.
+<div align="center">
 
-[AkinHost yolculuğunun tamamını oku →](https://akinhost.com/hakkimizda)
+### Practical products. Reliable infrastructure. Verifiable delivery.
+
+<sub>Ürün mühendisliği · self-hosted altyapı · masaüstü entegrasyonu · otomasyon</sub>
+
+[AkinHost yolculuğunu keşfet ↗](https://akinhost.com/hakkimizda)
+
+</div>
 
 ## Seçili ürünler
 
@@ -65,43 +85,72 @@ I build practical software around **product engineering, self-hosted infrastruct
 <p><a href="https://github.com/akin-umit/supabase-turkiye-community">Kaynak depoya git ↗</a></p>
 </td>
 </tr>
+<tr>
+<td width="58%" valign="middle">
+<img src="assets/aqenta-ecosystem.png" width="100%" alt="Aqenta web yönetimi, POS, Connect Agent ve self-hosted veri sistem tasarımı" />
+</td>
+<td width="42%" valign="middle">
+<h3>Aqenta sistem tasarımı</h3>
+<p>Web yönetimi, işletme ve POS akışları, yerel Windows Connect Agent ve self-hosted veri katmanı tek doğrulanabilir çalışma zincirinde buluşur.</p>
+<p><strong>Akış:</strong><br />İşletme &amp; POS → Web yönetimi → Connect Agent → Güvenli veri katmanı</p>
+<p><strong>Prensip:</strong> Yerel cihazlarla bulut operasyonunu birbirinden koparmadan; kurulum, güncelleme ve geri dönüş adımlarını kontrollü tutmak.</p>
+</td>
+</tr>
 </table>
 
 <sub>Özgün ürün konsept görselleri bu profil için üretildi. Özel ürünler problem alanlarını gösterecek düzeyde özetlenir; özel kod, müşteri verisi ve operasyon ayrıntıları paylaşılmaz.</sub>
 
-## Aqenta sistem tasarımı
-
-![Aqenta ürün ekosistemi — web paneli, POS, yerel ajan ve self-hosted altyapı](assets/aqenta-ecosystem.png)
-
-<div align="center"><sub>İşletme ve POS → Web yönetimi → Yerel Connect ajanı → Güvenli self-hosted veri katmanı</sub></div>
-
 ## Açık kaynak katkıları
 
-| Çalışma | Katkı | Bağlantı |
-|---|---|---|
-| **Antigravity TR** | Desktop 2.38.0 uyumluluğu, Windows kurulum/geri alma başlatıcıları ve dokümantasyon | [PR #2](https://github.com/foztrk/antigravity-tr/pull/2) |
-| **Supabase Türkiye Community** | Türkçe kaynaklar ve self-host topluluk çalışmaları | [Repository](https://github.com/akin-umit/supabase-turkiye-community) |
-| **Supabase** | Upstream kaynak takibi ve Supabase tabanlı araştırmalar | [Fork](https://github.com/akin-umit/supabase) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>Antigravity TR</h3>
+<p>Desktop 2.38.0 uyumluluğu, Windows kurulum/geri alma başlatıcıları ve dokümantasyon.</p>
+<p><a href="https://github.com/foztrk/antigravity-tr/pull/2">Pull request #2 ↗</a></p>
+</td>
+<td width="34%" valign="top">
+<h3>Supabase Türkiye</h3>
+<p>Türkçe kaynaklar, self-host iyileştirmeleri ve topluluk odaklı kurulum çalışmaları.</p>
+<p><a href="https://github.com/akin-umit/supabase-turkiye-community">Topluluk deposu ↗</a></p>
+</td>
+<td width="33%" valign="top">
+<h3>Supabase upstream</h3>
+<p>Kaynak takibi, platform araştırmaları ve self-hosted ürün geliştirme çalışmaları.</p>
+<p><a href="https://github.com/akin-umit/supabase">Fork deposu ↗</a></p>
+</td>
+</tr>
+</table>
 
-## Teknoloji alanım
+## Mühendislik yaklaşımı
 
-![TypeScript, JavaScript, React, Node.js, .NET, Supabase, PostgreSQL, Docker, PowerShell ve Windows](assets/tech-stack.svg)
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/tech-stack.svg" width="100%" alt="TypeScript, JavaScript, React, Node.js, .NET, Supabase, PostgreSQL, Docker, PowerShell ve Windows" />
+<h3>Ürün ve altyapı birlikte</h3>
+<p>Web ürününden veri katmanına, masaüstü entegrasyonundan dağıtım otomasyonuna kadar sistemi uçtan uca ele alırım.</p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/engineering-flow.svg" width="100%" alt="Kaynaktan canlı doğrulamaya ve geri alma planına uzanan mühendislik akışı" />
+<h3>Kanıtlanabilir teslim</h3>
+<p>Kaynak, test, paket, dağıtım ve canlı doğrulamayı ayrı aşamalar olarak izler; değişiklikten önce yedekleme ve geri dönüş yolunu tasarlarım.</p>
+</td>
+</tr>
+</table>
 
-## Teslim standardım
-
-![Kaynaktan canlı doğrulamaya ve geri alma planına uzanan mühendislik akışı](assets/engineering-flow.svg)
-
-Benim için “çalışıyor” demek yalnızca kodun derlenmesi değildir. Veri güvenliği, yeniden üretilebilir kurulum, gözlemlenebilirlik ve gerektiğinde güvenli geri dönüş de çözümün parçasıdır.
-
-- Kaynak, test, paket ve canlı dağıtım durumlarını birbirinden ayırırım.
-- Yedekleme ve geri alma yolunu değişiklikten önce tasarlarım.
-- Başarıyı varsaymak yerine test, sürüm ve canlı doğrulama kanıtıyla gösteririm.
+> Benim için “çalışıyor” demek yalnızca kodun derlenmesi değildir. Veri güvenliği, yeniden üretilebilir kurulum, gözlemlenebilirlik ve güvenli geri dönüş de çözümün parçasıdır.
 
 ## İletişim
 
-Açık kaynak çalışmaları, hata bildirimleri ve katkılar için ilgili projenin **Issues** bölümünü kullanabilirsiniz. Türkçe ve İngilizce iletişim kurabilirim.
-
 <div align="center">
+
+**Ürün geliştirme · altyapı iş birlikleri · açık kaynak katkıları**
+
+Açık kaynak çalışmaları ve hata bildirimleri için ilgili projenin **Issues** bölümünü kullanabilirsiniz.<br />
+Türkçe ve İngilizce iletişim kurabilirim.
+
+[GitHub](https://github.com/akin-umit) · [AkinHost](https://akinhost.com) · [Aqenta](https://app.aqenta.com.tr)
 
 <sub>Build carefully. Verify honestly. Improve continuously.</sub>
 
